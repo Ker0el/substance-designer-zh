@@ -39,10 +39,10 @@ ArchitecturesInstallIn64BitMode=x64compatible
 MinVersion=10.0
 InfoBeforeFile={#ProjectDir}\installer\安装说明.txt
 OutputDir={#ProjectDir}\dist
-OutputBaseFilename=星空汉化_SD插件_v{#MyAppVersion}_安装包
+OutputBaseFilename=SD_zh-CN_v{#MyAppVersion}_Setup
 Compression=lzma2/max
 SolidCompression=yes
-WizardStyle=modern dynamic
+WizardStyle=modern light
 CloseApplications=no
 RestartApplications=no
 UninstallDisplayName={#MyAppName}
@@ -124,6 +124,7 @@ var
 begin
   Base := 'SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall';
   Result :=
+    FileExists(ExpandConstant('{autopf}\Adobe\Adobe Substance 3D Designer\Adobe Substance 3D Designer.exe')) or
     FileExists(ExpandConstant('{autopf}\Adobe\Adobe Substance 3D Designer\Designer.exe')) or
     ScanUninstall(HKLM, Base) or
     ScanUninstall(HKLM32, Base) or

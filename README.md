@@ -1,6 +1,6 @@
 # 星空汉化 · Substance 3D Designer 中文插件
 
-面向 Windows 版 **Adobe Substance 3D Designer 14 及以上（本机实测 16.0.7）** 的显示层中文补全插件。
+面向 Windows 版 **Adobe Substance 3D Designer 14 及以上（已在 16.0.7、16.1.0 实测）** 的显示层中文补全插件。
 只翻译“画出来的那一刻”，不修改控件原文、模型数据、输入内容或工程文件。
 
 > English: a display-only Chinese localization plugin for Adobe Substance 3D Designer on Windows.
@@ -13,7 +13,7 @@
 **方式一：安装包（推荐）**
 
 1. 完全退出 Substance 3D Designer。
-2. 运行 `xingkong_zh_v0.1.2_setup.exe`（本地构建产物同名文件为 `星空汉化_SD插件_v0.1.2_安装包.exe`），按提示下一步。
+2. 运行 `SD_zh-CN_v0.1.2_Setup.exe`，按提示下一步。
 3. 启动 Designer，打开 **工具 → 插件管理器（Tools → Plugin Manager）**，启用 `xingkong_zh`。
 4. 菜单栏出现 **星空汉化** 即安装成功。
 

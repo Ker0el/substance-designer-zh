@@ -1,5 +1,7 @@
 ﻿星空汉化 · Substance 3D Designer 中文插件 v0.1.2
 
+支持版本：Windows x64 版 Adobe Substance 3D Designer 14 及以上（已在 16.0.7、16.1.0 实测）
+
 功能
   · 菜单、按钮、参数、资源架、下拉框、tooltip 中文化
   · 资源架支持中文和英文搜索
